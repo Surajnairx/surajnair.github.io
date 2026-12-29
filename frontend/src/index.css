@@ -1,0 +1,166 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+    :root {
+      --concrete: #F5F5F3;
+      --pitch: #111111;
+      --safety-orange: #FF4D00;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--concrete);
+      color: var(--pitch);
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .font-monolith {
+      font-family: 'Archivo Black', sans-serif;
+      letter-spacing: -0.04em;
+    }
+
+    .font-mono-tech {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .brutalist-box { border-radius: 0px; }
+
+    /* Custom Magnetic Cursor (Desktop only) */
+    @media (hover: hover) and (pointer: fine) {
+      #custom-cursor {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 14px;
+        height: 14px;
+        background-color: var(--safety-orange);
+        border-radius: 9999px;
+        pointer-events: none;
+        z-index: 9999;
+        transform: translate(-50%, -50%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: width 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+                    height 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+                    background-color 0.25s ease,
+                    border-radius 0.25s ease;
+      }
+
+      #custom-cursor.is-expanded {
+        width: 148px;
+        height: 36px;
+        border-radius: 0px;
+        background-color: var(--pitch);
+        border: 1px solid var(--safety-orange);
+      }
+
+      #cursor-label {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: #FFFFFF;
+        opacity: 0;
+        white-space: nowrap;
+        transition: opacity 0.18s ease;
+      }
+
+      #custom-cursor.is-expanded #cursor-label { opacity: 1; }
+    }
+
+    @media (hover: none), (pointer: coarse) {
+      #custom-cursor { display: none !important; }
+    }
+
+    /* Preloader */
+    #preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 9998;
+      background-color: var(--pitch);
+      color: var(--concrete);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 2rem;
+    }
+
+    /* Shutter Wipe */
+    .shutter-curtain {
+      clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+      will-change: clip-path;
+    }
+
+    /* Hero Line Reveal */
+    .line-mask { overflow: hidden; display: block; }
+    .line-inner { display: block; transform: translateY(110%); will-change: transform; }
+
+    /* Swiss Background Grid */
+    .swiss-grid-light {
+      background-image:
+        linear-gradient(to right, rgba(17, 17, 17, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(17, 17, 17, 0.05) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+
+    /* Marquee */
+    @keyframes marqueeMove {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeMove 24s linear infinite;
+      will-change: transform;
+    }
+    .marquee-container:hover .marquee-track { animation-play-state: paused; }
+
+    /* Stacking Cards */
+    .stack-card {
+      position: sticky;
+      top: 5.5rem;
+      transform-origin: center top;
+      will-change: transform, opacity;
+    }
+
+    /* Modal */
+    #project-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9995;
+      background: rgba(17, 17, 17, 0.85);
+      backdrop-filter: blur(4px);
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    #project-modal.open { display: flex; }
+
+    /* Toast */
+    #toast-msg {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 9996;
+      transform: translateY(140%);
+      opacity: 0;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+    }
+    #toast-msg.show { transform: translateY(0); opacity: 1; }
+  
+body { overflow-x: hidden; }
+html { scroll-padding-top: 64px; }
+@media (prefers-reduced-motion: reduce) {
+ *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+ .line-inner { transform: none !important; }
+ .shutter-curtain { clip-path: none !important; }
+ #preloader, #custom-cursor { display: none !important; }
+}
