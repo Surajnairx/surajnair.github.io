@@ -68,14 +68,14 @@ export default function MernSection() {
         </div>
 
         <div className="mt-6 border border-[#111111] bg-white p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-  <p className="text-sm sm:text-base text-[#111111]/85 leading-relaxed max-w-4xl">
-    <strong className="font-bold text-[#111111]">Beyond Core MERN:</strong> I extend this foundation with{" "}
-    <strong className="font-bold">Tailwind CSS</strong> for rapid UI systems,{" "}
-    <strong className="font-bold">FastAPI</strong> for high-performance Python microservices, and{" "}
-    <strong className="font-bold">RAG / LLM pipelines</strong> backed by Hugging Face Transformers and ChromaDB vector search.
-  </p>
-  <span className="font-mono-tech text-xs font-bold text-[#FF4D00] shrink-0 uppercase tracking-wider">MERN + AI/LLM</span>
-</div>
+          <p className="text-sm sm:text-base text-[#111111]/85 leading-relaxed max-w-4xl">
+            <strong className="font-bold text-[#111111]">Beyond Core MERN:</strong> I extend this foundation with{" "}
+            <strong className="font-bold">Tailwind CSS</strong> for rapid UI systems,{" "}
+            <strong className="font-bold">FastAPI</strong> for high-performance Python microservices, and{" "}
+            <strong className="font-bold">RAG / LLM pipelines</strong> backed by Hugging Face Transformers and ChromaDB vector search.
+          </p>
+          <span className="font-mono-tech text-xs font-bold text-[#FF4D00] shrink-0 uppercase tracking-wider">MERN + AI/LLM</span>
+        </div>
 
       </div>
     </section>
