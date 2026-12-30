@@ -19,8 +19,8 @@ export default function Projects({ onSelect }) { return (<div onClick={(e) => { 
 <rect width="800" height="500" fill="#18191B"></rect>
 <path d="M0 100H800M0 200H800M0 300H800M0 400H800M160 0V500M320 0V500M480 0V500M640 0V500" stroke="rgba(255,255,255,0.06)" strokeWidth="1"></path>
 <rect x="90" y="130" width="240" height="230" fill="#232528" stroke="#F5F5F3" strokeWidth="2"></rect>
-<rect x="400" y="100" width="310" height="260" fill="#FF4D00" fill-opacity="0.9" stroke="#111111" strokeWidth="2"></rect>
-<line x1="330" y1="245" x2="400" y2="245" stroke="#F5F5F3" strokeWidth="4" stroke-dasharray="8 6"></line>
+<rect x="400" y="100" width="310" height="260" fill="#FF4D00" fillOpacity="0.9" stroke="#111111" strokeWidth="2"></rect>
+<line x1="330" y1="245" x2="400" y2="245" stroke="#F5F5F3" strokeWidth="4" strokeDasharray="8 6"></line>
 <text x="115" y="425" fill="#F5F5F3" fontFamily="JetBrains Mono" fontSize="14" fontWeight="600">FLAN-T5 + FASTAPI</text>
 <text x="540" y="425" fill="#FF4D00" fontFamily="JetBrains Mono" fontSize="14" fontWeight="600">CHROMADB / RAG</text>
 </svg>
@@ -68,7 +68,7 @@ export default function Projects({ onSelect }) { return (<div onClick={(e) => { 
 <circle cx="260" cy="230" r="90" fill="none" stroke="#F5F5F3" strokeWidth="2"></circle>
 <circle cx="260" cy="230" r="55" fill="#FF4D00"></circle>
 <circle cx="520" cy="230" r="90" fill="#111111" stroke="#FF4D00" strokeWidth="3"></circle>
-<line x1="260" y1="230" x2="520" y2="230" stroke="#F5F5F3" strokeWidth="3" stroke-dasharray="10 8"></line>
+<line x1="260" y1="230" x2="520" y2="230" stroke="#F5F5F3" strokeWidth="3" strokeDasharray="10 8"></line>
 <text x="110" y="425" fill="#F5F5F3" fontFamily="JetBrains Mono" fontSize="14" fontWeight="600">EMPLOYEE NETWORK</text>
 <text x="530" y="425" fill="#FF4D00" fontFamily="JetBrains Mono" fontSize="14" fontWeight="600">REACT + FIREBASE</text>
 </svg>

@@ -7,12 +7,11 @@ export default function Hero() { return (
 <span className="w-2.5 h-2.5 bg-[#FF4D00] inline-block"></span>
 <span>FULL STACK (MERN / NEXT.JS) & AI/LLM ENGINEER</span>
 </div>
-<div className="text-[#111111]/70">PUNE, MAHARASHTRA, INDIA • GITHUB.COM/SURAJNAIRX</div>
+<div className="text-[#111111]/70">PUNE, MAHARASHTRA, INDIA • <span className="text-[#FF4D00]">GITHUB.COM/SURAJNAIRX</span></div>
 </div>
 <h1 className="font-monolith text-[12vw] sm:text-[9.5vw] lg:text-[7.8vw] leading-[0.88] uppercase text-[#111111]">
 <span className="line-mask"><span className="line-inner">SURAJ</span></span>
 <span className="line-mask"><span className="line-inner text-[#FF4D00]">NAIR</span></span>
-<span className="line-mask"><span className="line-inner">SYSTEMS</span></span>
 </h1>
 <div className="mt-12 lg:mt-16 grid grid-cols-1 lg:grid-cols-12 border-t border-[#111111] pt-8 gap-8 items-end">
 <div className="lg:col-span-6">
