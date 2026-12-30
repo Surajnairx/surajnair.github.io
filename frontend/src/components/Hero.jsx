@@ -26,11 +26,20 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Center Headline */}
-        <h1 className="my-auto py-8 font-monolith text-[14vw] sm:text-[10.5vw] lg:text-[8.2vw] leading-[0.88] uppercase text-[#111111]">
-          <span className="line-mask"><span className="line-inner">SURAJ</span></span>
-          <span className="line-mask"><span className="line-inner text-[#FF4D00]">NAIR</span></span>
-        </h1>
+        {/* Center Headline + Index Line */}
+        <div className="my-auto py-8 sm:py-10">
+          <h1 className="font-monolith text-[19vw] sm:text-[11vw] lg:text-[8.2vw] leading-[0.86] uppercase text-[#111111]">
+            <span className="line-mask"><span className="line-inner">SURAJ</span></span>
+            <span className="line-mask"><span className="line-inner text-[#FF4D00]">NAIR</span></span>
+          </h1>
+
+          <div className="mt-5 flex items-center justify-between gap-4 font-mono-tech text-[11px] uppercase tracking-widest text-[#111111]/65">
+            <span>00 // MONOLITH HERO</span>
+            <a href="#metrics" className="hover:text-[#FF4D00] transition">
+              SCROLL TO INDEX ↓
+            </a>
+          </div>
+        </div>
 
         {/* Bottom Copy & CTAs */}
         <div className="grid grid-cols-1 lg:grid-cols-12 border-t border-[#111111] pt-6 sm:pt-8 gap-6 sm:gap-8 items-end">
